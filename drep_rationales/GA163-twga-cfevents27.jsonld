@@ -1,0 +1,56 @@
+{
+  "@context": {
+    "CIP100": "https://github.com/cardano-foundation/CIPs/blob/master/CIP-0100/README.md#",
+    "hashAlgorithm": "CIP100:hashAlgorithm",
+    "body": {
+      "@id": "CIP100:body",
+      "@context": {
+        "references": {
+          "@id": "CIP100:references",
+          "@container": "@set",
+          "@context": {
+            "GovernanceMetadata": "CIP100:GovernanceMetadataReference",
+            "Other": "CIP100:OtherReference",
+            "label": "CIP100:reference-label",
+            "uri": "CIP100:reference-uri",
+            "referenceHash": {
+              "@id": "CIP100:referenceHash",
+              "@context": {
+                "hashDigest": "CIP100:hashDigest",
+                "hashAlgorithm": "CIP100:hashAlgorithm"
+              }
+            }
+          }
+        },
+        "comment": "CIP100:comment",
+        "externalUpdates": {
+          "@id": "CIP100:externalUpdates",
+          "@context": {
+            "title": "CIP100:update-title",
+            "uri": "CIP100:uri"
+          }
+        }
+      }
+    },
+    "authors": {
+      "@id": "CIP100:authors",
+      "@container": "@set",
+      "@context": {
+        "name": "http://xmlns.com/foaf/0.1/name",
+        "witness": {
+          "@id": "CIP100:witness",
+          "@context": {
+            "witnessAlgorithm": "CIP100:witnessAlgorithm",
+            "publicKey": "CIP100:publicKey",
+            "signature": "CIP100:signature"
+          }
+        }
+      }
+    }
+  },
+  "authors": [],
+  "body": {
+    "comment": "I vote YES on \"Cardano Global Events 2027\" (3815fd9e916c8fdeb0dfde556860f4600bdd981f11a76b0bfb6b30edf9a5e947#0).\n\nOne of the recurring themes from speaking to people from outside of the Cardano ecosystem at Rare Evo 2026 was \"what's new with Cardano?\". Some said, \"I followed it back in the day but haven't kept up with it\", and conversations usually ended with \"that's interesting, thanks for the info, I'll check it out again\".\n\nAs the old saying goes, \"out of sight, out of mind\". If there was zero Cardano presence at events, these questions would not even enter someone's consciousness, let alone have someone there to invite them and have an engaging conversation. Physical visibility still shapes perception of commitment and relevance.\n\nThe ecosystem has always struggled to vote in favour of proposals such as this, whether from the Cardano Foundation or someone else. Discover Cardano has achieved great things through its targeted and considered approach, but it too has historically struggled to gain community support for funding. If Cardano is not in the room, it will struggle to be in the conversations, and no one else is putting up as comprehensive a global plan for 2027 as this."
+  },
+  "hashAlgorithm": "blake2b-256"
+}
