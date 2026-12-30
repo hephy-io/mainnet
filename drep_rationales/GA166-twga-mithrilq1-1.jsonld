@@ -1,0 +1,56 @@
+{
+  "@context": {
+    "CIP100": "https://github.com/cardano-foundation/CIPs/blob/master/CIP-0100/README.md#",
+    "hashAlgorithm": "CIP100:hashAlgorithm",
+    "body": {
+      "@id": "CIP100:body",
+      "@context": {
+        "references": {
+          "@id": "CIP100:references",
+          "@container": "@set",
+          "@context": {
+            "GovernanceMetadata": "CIP100:GovernanceMetadataReference",
+            "Other": "CIP100:OtherReference",
+            "label": "CIP100:reference-label",
+            "uri": "CIP100:reference-uri",
+            "referenceHash": {
+              "@id": "CIP100:referenceHash",
+              "@context": {
+                "hashDigest": "CIP100:hashDigest",
+                "hashAlgorithm": "CIP100:hashAlgorithm"
+              }
+            }
+          }
+        },
+        "comment": "CIP100:comment",
+        "externalUpdates": {
+          "@id": "CIP100:externalUpdates",
+          "@context": {
+            "title": "CIP100:update-title",
+            "uri": "CIP100:uri"
+          }
+        }
+      }
+    },
+    "authors": {
+      "@id": "CIP100:authors",
+      "@container": "@set",
+      "@context": {
+        "name": "http://xmlns.com/foaf/0.1/name",
+        "witness": {
+          "@id": "CIP100:witness",
+          "@context": {
+            "witnessAlgorithm": "CIP100:witnessAlgorithm",
+            "publicKey": "CIP100:publicKey",
+            "signature": "CIP100:signature"
+          }
+        }
+      }
+    }
+  },
+  "authors": [],
+  "body": {
+    "comment": "I vote ABSTAIN on \"Withdraw ₳2,317,500 for Mithril Protocol continuous development and maintenance\" (0d9a034453e6629bec902c7415452bdd65425d1fb33196dbda1d26b28bfa7955#0).\n\nAnyone who knows me knows that I am a massive fan of Mithril. As an SPO it has saved me multiple hours on various networks when it comes to bootstrapping Cardano nodes. Whether it be for setting up new nodes, restoring after a crash, or upgrading to a node version that would require a replay. It has also proven a great litmus test for me when evaluating which SPOs have put in the extra effort to run it alongside their nodes, for the greater good of the ecosystem, and without additional reward. I have long felt that delegation should be that reward and ada holders should prioritise those SPOs that are Mithril Signers above others that are not, in order to incentivise greater adoption.\n\nHowever, I have decided to abstain on this proposal. Largely because there is now a [revised proposal](https://gov.tools/actions/gov_action1x7fdwl580t7elpy9razxtpz289g62ka42q5uhjd5z5rmnyvcdnksqeywc8p) now on-chain. Secondly, because this first proposal felt like a shopping list of features to justify the ask, while there were still some outstanding items remaining from the previous treasury withdrawal proposal.\n\nMy advice for the Teragone Factory team, when seeking bridge funding for Q1 until the wider IO spinout proposals appear together in Q1-Q2, would be to focus on hard fork readiness. The team had budgeted for work up until the end of December 2026. The first hard fork candidate node did not appear until very late December 2026 and has only just been deployed to the Preview testnet. The Mithril team can only integrate against the latest available node and so priority for Q1 is continuing to follow the hard fork candidate developments and ensuring Mithril is ready for the Dijkstra hard fork. This is paramount above any other potential new features. The greatest risk to not funding Mithril in Q1 right now is it not being ready for the hard fork and the Cardano ecosystem losing the benefits of the Mithril protocol. Upgrading to nodes after the hard fork would take much longer and the recently revived Daedalus wallet would revert back to hours and days-long syncing times.\n\nGoogle Data Studio is currently unavailable at the time of writing this rationale and so pulling the latest Mithril stats is not possible, however when I previously checked earlier in December 2026, there had been around 8800 database restorations using Mithril on Mainnet in 2026. At a conservative sync time of 8 hours, that's a saving of nearly 70,000 hours combined node sync times (from genesis). Mithril continues to provide great value to node operators and full-node wallet users in the ecosystem, even if it is a little misunderstood, under-marketed, and under-incentivised. I will likely vote YES on the revised proposal as the ecosystem cannot afford to lose the benefits it provides during this crucial hard fork period. This is where the focus of a Q1 Mithril treasury withdrawal proposal should be in my opinion."
+  },
+  "hashAlgorithm": "blake2b-256"
+}

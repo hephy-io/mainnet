@@ -1,0 +1,56 @@
+{
+  "@context": {
+    "CIP100": "https://github.com/cardano-foundation/CIPs/blob/master/CIP-0100/README.md#",
+    "hashAlgorithm": "CIP100:hashAlgorithm",
+    "body": {
+      "@id": "CIP100:body",
+      "@context": {
+        "references": {
+          "@id": "CIP100:references",
+          "@container": "@set",
+          "@context": {
+            "GovernanceMetadata": "CIP100:GovernanceMetadataReference",
+            "Other": "CIP100:OtherReference",
+            "label": "CIP100:reference-label",
+            "uri": "CIP100:reference-uri",
+            "referenceHash": {
+              "@id": "CIP100:referenceHash",
+              "@context": {
+                "hashDigest": "CIP100:hashDigest",
+                "hashAlgorithm": "CIP100:hashAlgorithm"
+              }
+            }
+          }
+        },
+        "comment": "CIP100:comment",
+        "externalUpdates": {
+          "@id": "CIP100:externalUpdates",
+          "@context": {
+            "title": "CIP100:update-title",
+            "uri": "CIP100:uri"
+          }
+        }
+      }
+    },
+    "authors": {
+      "@id": "CIP100:authors",
+      "@container": "@set",
+      "@context": {
+        "name": "http://xmlns.com/foaf/0.1/name",
+        "witness": {
+          "@id": "CIP100:witness",
+          "@context": {
+            "witnessAlgorithm": "CIP100:witnessAlgorithm",
+            "publicKey": "CIP100:publicKey",
+            "signature": "CIP100:signature"
+          }
+        }
+      }
+    }
+  },
+  "authors": [],
+  "body": {
+    "comment": "I vote NO on \"Withdraw 3,120,000 ada for Republic Integration: Wallet, & Token Management\" (b00571244ed277b36ca18a5b9bfffb87e098e803600d199ea7885cfc0d1f7f37#0).\n\nThis proposal currently sits at 0.94% DRep approval. Since the proposal was submitted I have not witnessed much, if any, engagement with the Cardano community to attempt to provide additional context and to garner support for the proposal. A quick visit to the Republic [X account](https://x.com/joinrepublic) and searches for \"Cardano\" and \"ada\" return no search results showing not a single X post or reply from the account using these terms.\n\nYes, we absolutely need teams from outside of the Cardano ecosystem showing up, taking an interest, and integrating Cardano. However, the Cardano treasury is not a free money pit and I would expect more engagement from anyone requesting 3.12M ada for any proposal and have stated the same previously on other proposals that have acted the same way – put forth a proposal with little follow up engagement as to who they are and why they should be funded. Therefore, it's a no from me at this time."
+  },
+  "hashAlgorithm": "blake2b-256"
+}
